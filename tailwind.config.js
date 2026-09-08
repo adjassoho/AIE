@@ -18,6 +18,18 @@ export default {
         "2xl": "1400px",
       },
     },
+    fontSize: {
+      xs: ['0.875rem', { lineHeight: '1.5' }],
+      sm: ['1rem', { lineHeight: '1.6' }],
+      base: ['1.125rem', { lineHeight: '1.75' }],
+      lg: ['1.25rem', { lineHeight: '1.75' }],
+      xl: ['1.5rem', { lineHeight: '1.75' }],
+      '2xl': ['1.875rem', { lineHeight: '2rem' }],
+      '3xl': ['2.25rem', { lineHeight: '2.5rem' }],
+      '4xl': ['3rem', { lineHeight: '1.2' }],
+      '5xl': ['3.75rem', { lineHeight: '1.2' }],
+      '6xl': ['4.5rem', { lineHeight: '1.1' }],
+    },
     extend: {
       colors: {
         border: "hsl(var(--border))",

@@ -5,14 +5,13 @@ const Footer = () => {
   const quickLinks = [
     { label: "À propos", href: '/#about' },
     { label: 'Programmes', href: '/#programs' },
-    { label: 'Vision LYFE', href: '/#lyfe' },
     { label: 'LYFE Innovation', href: '/lyfe-innovation' },
   ];
 
   const programs = [
-    { label: 'PRIMI 2024', href: '/primi' },
+    { label: 'Concours PRIMI', href: '/primi' },
     { label: "Journées d'Inspiration", href: '/journees-inspiration' },
-    { label: "Journées d'Incubation", href: '/journees-incubation' },
+    { label: "Programme d'Incubation", href: '/journees-incubation' },
   ];
 
   const socialLinks = [
@@ -47,7 +46,7 @@ const Footer = () => {
               <h3 className="text-2xl font-bold text-foreground tracking-wider">AIE</h3>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Agence d'Innovation et d'Entrepreneuriat - Catalyseur de l'innovation et de l'entrepreneuriat en Afrique.
+              Association pour l’Innovation et l’Entrepreneuriat.
             </p>
             <div className="flex items-center gap-3 pt-2">
               {socialLinks.map((social, index) => (
@@ -122,7 +121,7 @@ const Footer = () => {
                   href="mailto:contact@lacceralylfe.com"
                   className="text-sm text-muted-foreground hover:text-lime transition-colors duration-300"
                 >
-                  contact@lacceralylfe.com
+                  aie.impacts@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -131,7 +130,7 @@ const Footer = () => {
                   href="tel:+22900000000"
                   className="text-sm text-muted-foreground hover:text-lime transition-colors duration-300"
                 >
-                  +229 00 00 00 00
+                  +229 01 97 95 79 25
                 </a>
               </li>
             </ul>
@@ -150,20 +149,7 @@ const Footer = () => {
             </p>
           </div>
 
-          <div className="flex items-center gap-6">
-            <a
-              href="#"
-              className="text-xs text-muted-foreground hover:text-lime transition-colors duration-300"
-            >
-              Politique de confidentialité
-            </a>
-            <a
-              href="#"
-              className="text-xs text-muted-foreground hover:text-lime transition-colors duration-300"
-            >
-              Conditions d'utilisation
-            </a>
-          </div>
+          
         </div>
       </div>
     </footer>

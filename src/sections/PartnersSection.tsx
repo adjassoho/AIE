@@ -38,7 +38,7 @@ const PartnersSection = () => {
   };
 
   return (
-    <section ref={ref} className="relative w-full py-24 bg-background overflow-hidden border-t border-white/5">
+    <section ref={ref} className="relative w-full py-24 bg-background overflow-hidden border-t border-border/40">
       {/* Background elements */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -55,21 +55,21 @@ const PartnersSection = () => {
 
       <div className="relative z-10 w-full px-8 lg:px-16">
         {/* Section header */}
-        <motion.div 
+        <motion.div
           className="flex items-center gap-4 mb-16"
           initial={{ opacity: 0, x: -30 }}
           animate={isInView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.8 }}
         >
-          <span className="font-display text-sm tracking-[0.3em] text-gray-400 uppercase font-normal">Nos partenaires</span>
-          <motion.div 
+          <span className="font-syne text-xl tracking-[0.25em] text-muted-foreground uppercase font-normal">Nos partenaires</span>
+          <motion.div
             className="flex-1 decorative-line max-w-[150px]"
             initial={{ scaleX: 0 }}
             animate={isInView ? { scaleX: 1 } : {}}
             transition={{ duration: 1, delay: 0.3 }}
             style={{ originX: 0 }}
           />
-          <motion.div 
+          <motion.div
             className="decorative-dot"
             initial={{ scale: 0 }}
             animate={isInView ? { scale: 1 } : {}}
@@ -93,7 +93,7 @@ const PartnersSection = () => {
               Ensemble pour un
             </motion.span>
             <br />
-            <motion.span 
+            <motion.span
               className="text-lime"
               initial={{ opacity: 0, x: -20 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
@@ -102,13 +102,13 @@ const PartnersSection = () => {
               avenir durable.
             </motion.span>
           </h2>
-          <motion.p 
+          <motion.p
             className="text-muted-foreground text-xs leading-relaxed font-light max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.8 }}
           >
-            Nos partenaires stratégiques partagent notre vision d'un écosystème d'innovation 
+            Nos partenaires stratégiques partagent notre vision d'un écosystème d'innovation
             durable et nous accompagnent dans notre mission de catalyser le potentiel entrepreneurial.
           </motion.p>
         </motion.div>
@@ -135,7 +135,7 @@ const PartnersSection = () => {
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                     <div className="absolute inset-0 bg-gradient-to-t from-lime/10 to-transparent" />
                   </div>
-                  
+
                   {/* Logo */}
                   <div className="relative z-10 w-full h-full flex items-center justify-center">
                     <img
@@ -146,7 +146,7 @@ const PartnersSection = () => {
                   </div>
 
                   {/* Decorative corner */}
-                  <motion.div 
+                  <motion.div
                     className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-lime/0 group-hover:border-lime/50 transition-colors duration-500"
                     initial={{ scale: 0 }}
                     animate={isInView ? { scale: 1 } : {}}
@@ -155,7 +155,7 @@ const PartnersSection = () => {
                 </div>
 
                 {/* Partner name - appears on hover */}
-                <motion.div 
+                <motion.div
                   className="absolute -bottom-8 left-0 right-0 text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                   initial={{ y: -10 }}
                   whileHover={{ y: 0 }}
@@ -176,12 +176,12 @@ const PartnersSection = () => {
           animate={isInView ? { scale: 1, rotate: 0 } : {}}
           transition={{ duration: 1.2, delay: 1.5, ease: [0.22, 1, 0.36, 1] }}
         >
-          <motion.div 
+          <motion.div
             className="absolute inset-0 flex items-center justify-center"
-            animate={{ 
+            animate={{
               rotate: 360,
             }}
-            transition={{ 
+            transition={{
               duration: 20,
               repeat: Infinity,
               ease: "linear"
